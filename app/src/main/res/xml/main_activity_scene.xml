@@ -1,0 +1,574 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MotionScene xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:motion="http://schemas.android.com/apk/res-auto">
+
+    <Transition
+        motion:autoTransition="animateToEnd"
+        motion:constraintSetEnd="@+id/start"
+        motion:constraintSetStart="@+id/end"
+        motion:duration="2000">
+
+        <KeyFrameSet>
+            <KeyAttribute
+                android:alpha="0.2"
+                android:scaleX="10"
+                android:scaleY="10"
+                motion:framePosition="0"
+                motion:motionTarget="@id/btn_left_to_right"
+                motion:transitionEasing="decelerate" />
+
+            <KeyAttribute
+                android:alpha="1"
+                android:scaleX="1"
+                android:scaleY="1"
+                motion:framePosition="10"
+                motion:motionTarget="@id/btn_left_to_right"
+                motion:transitionEasing="accelerate" />
+
+            <KeyAttribute
+                android:alpha="1"
+                android:scaleX="1.15"
+                android:scaleY="1.15"
+                motion:framePosition="15"
+                motion:motionTarget="@id/btn_left_to_right"
+                motion:transitionEasing="accelerate" />
+
+            <KeyAttribute
+                android:alpha="1"
+                android:scaleX="1"
+                android:scaleY="1"
+                motion:framePosition="20"
+                motion:motionTarget="@id/btn_left_to_right"
+                motion:transitionEasing="accelerate" />
+
+            <KeyAttribute
+                android:alpha="1"
+                android:scaleX="1.08"
+                android:scaleY="1.08"
+                motion:framePosition="25"
+                motion:motionTarget="@id/btn_left_to_right"
+                motion:transitionEasing="accelerate" />
+
+            <KeyAttribute
+                android:alpha="1"
+                android:scaleX="1"
+                android:scaleY="1"
+                motion:framePosition="30"
+                motion:motionTarget="@id/btn_left_to_right"
+                motion:transitionEasing="accelerate" />
+
+            <KeyAttribute
+                android:alpha="0"
+                android:scaleX="10"
+                android:scaleY="10"
+                motion:framePosition="9"
+                motion:motionTarget="@id/btn_faded"
+                motion:transitionEasing="decelerate" />
+
+            <KeyAttribute
+                android:alpha="0.2"
+                android:scaleX="10"
+                android:scaleY="10"
+                motion:framePosition="10"
+                motion:motionTarget="@id/btn_faded"
+                motion:transitionEasing="decelerate" />
+
+            <KeyAttribute
+                android:alpha="1"
+                android:scaleX="1"
+                android:scaleY="1"
+                motion:framePosition="20"
+                motion:motionTarget="@id/btn_faded"
+                motion:transitionEasing="accelerate" />
+
+            <KeyAttribute
+                android:alpha="1"
+                android:scaleX="1.15"
+                android:scaleY="1.15"
+                motion:framePosition="25"
+                motion:motionTarget="@id/btn_faded"
+                motion:transitionEasing="accelerate" />
+
+            <KeyAttribute
+                android:alpha="1"
+                android:scaleX="1"
+                android:scaleY="1"
+                motion:framePosition="30"
+                motion:motionTarget="@id/btn_faded"
+                motion:transitionEasing="accelerate" />
+
+            <KeyAttribute
+                android:alpha="1"
+                android:scaleX="1.08"
+                android:scaleY="1.08"
+                motion:framePosition="35"
+                motion:motionTarget="@id/btn_faded"
+                motion:transitionEasing="accelerate" />
+
+            <KeyAttribute
+                android:alpha="1"
+                android:scaleX="1"
+                android:scaleY="1"
+                motion:framePosition="40"
+                motion:motionTarget="@id/btn_faded"
+                motion:transitionEasing="accelerate" />
+
+            <KeyAttribute
+                android:alpha="0"
+                android:scaleX="10"
+                android:scaleY="10"
+                motion:framePosition="19"
+                motion:motionTarget="@id/btn_scale_down"
+                motion:transitionEasing="decelerate" />
+
+            <KeyAttribute
+                android:alpha="0.2"
+                android:scaleX="10"
+                android:scaleY="10"
+                motion:framePosition="20"
+                motion:motionTarget="@id/btn_scale_down"
+                motion:transitionEasing="decelerate" />
+
+            <KeyAttribute
+                android:alpha="1"
+                android:scaleX="1"
+                android:scaleY="1"
+                motion:framePosition="30"
+                motion:motionTarget="@id/btn_scale_down"
+                motion:transitionEasing="accelerate" />
+
+            <KeyAttribute
+                android:alpha="1"
+                android:scaleX="1.15"
+                android:scaleY="1.15"
+                motion:framePosition="35"
+                motion:motionTarget="@id/btn_scale_down"
+                motion:transitionEasing="accelerate" />
+
+            <KeyAttribute
+                android:alpha="1"
+                android:scaleX="1"
+                android:scaleY="1"
+                motion:framePosition="40"
+                motion:motionTarget="@id/btn_scale_down"
+                motion:transitionEasing="accelerate" />
+
+            <KeyAttribute
+                android:alpha="1"
+                android:scaleX="1.08"
+                android:scaleY="1.08"
+                motion:framePosition="45"
+                motion:motionTarget="@id/btn_scale_down"
+                motion:transitionEasing="accelerate" />
+
+            <KeyAttribute
+                android:alpha="1"
+                android:scaleX="1"
+                android:scaleY="1"
+                motion:framePosition="50"
+                motion:motionTarget="@id/btn_scale_down"
+                motion:transitionEasing="accelerate" />
+
+            <KeyAttribute
+                android:alpha="0"
+                android:scaleX="10"
+                android:scaleY="10"
+                motion:framePosition="29"
+                motion:motionTarget="@id/btn_card_shuffle"
+                motion:transitionEasing="decelerate" />
+
+            <KeyAttribute
+                android:alpha="0.2"
+                android:scaleX="10"
+                android:scaleY="10"
+                motion:framePosition="30"
+                motion:motionTarget="@id/btn_card_shuffle"
+                motion:transitionEasing="decelerate" />
+
+            <KeyAttribute
+                android:alpha="1"
+                android:scaleX="1"
+                android:scaleY="1"
+                motion:framePosition="40"
+                motion:motionTarget="@id/btn_card_shuffle"
+                motion:transitionEasing="accelerate" />
+
+            <KeyAttribute
+                android:alpha="1"
+                android:scaleX="1.15"
+                android:scaleY="1.15"
+                motion:framePosition="45"
+                motion:motionTarget="@id/btn_card_shuffle"
+                motion:transitionEasing="accelerate" />
+
+            <KeyAttribute
+                android:alpha="1"
+                android:scaleX="1"
+                android:scaleY="1"
+                motion:framePosition="50"
+                motion:motionTarget="@id/btn_card_shuffle"
+                motion:transitionEasing="accelerate" />
+
+            <KeyAttribute
+                android:alpha="1"
+                android:scaleX="1.08"
+                android:scaleY="1.08"
+                motion:framePosition="55"
+                motion:motionTarget="@id/btn_card_shuffle"
+                motion:transitionEasing="accelerate" />
+
+            <KeyAttribute
+                android:alpha="1"
+                android:scaleX="1"
+                android:scaleY="1"
+                motion:framePosition="60"
+                motion:motionTarget="@id/btn_card_shuffle"
+                motion:transitionEasing="accelerate" />
+
+            <KeyAttribute
+                android:alpha="0"
+                android:scaleX="10"
+                android:scaleY="10"
+                motion:framePosition="39"
+                motion:motionTarget="@id/btn_splash01"
+                motion:transitionEasing="decelerate" />
+
+            <KeyAttribute
+                android:alpha="0.2"
+                android:scaleX="10"
+                android:scaleY="10"
+                motion:framePosition="40"
+                motion:motionTarget="@id/btn_splash01"
+                motion:transitionEasing="decelerate" />
+
+            <KeyAttribute
+                android:alpha="1"
+                android:scaleX="1"
+                android:scaleY="1"
+                motion:framePosition="50"
+                motion:motionTarget="@id/btn_splash01"
+                motion:transitionEasing="accelerate" />
+
+            <KeyAttribute
+                android:alpha="1"
+                android:scaleX="1.15"
+                android:scaleY="1.15"
+                motion:framePosition="55"
+                motion:motionTarget="@id/btn_splash01"
+                motion:transitionEasing="accelerate" />
+
+            <KeyAttribute
+                android:alpha="1"
+                android:scaleX="1"
+                android:scaleY="1"
+                motion:framePosition="60"
+                motion:motionTarget="@id/btn_splash01"
+                motion:transitionEasing="accelerate" />
+
+            <KeyAttribute
+                android:alpha="1"
+                android:scaleX="1.08"
+                android:scaleY="1.08"
+                motion:framePosition="65"
+                motion:motionTarget="@id/btn_splash01"
+                motion:transitionEasing="accelerate" />
+
+            <KeyAttribute
+                android:alpha="1"
+                android:scaleX="1"
+                android:scaleY="1"
+                motion:framePosition="70"
+                motion:motionTarget="@id/btn_splash01"
+                motion:transitionEasing="accelerate" />
+
+            <KeyAttribute
+                android:alpha="0"
+                android:scaleX="10"
+                android:scaleY="10"
+                motion:framePosition="49"
+                motion:motionTarget="@id/btn_splash02"
+                motion:transitionEasing="decelerate" />
+
+            <KeyAttribute
+                android:alpha="0.2"
+                android:scaleX="10"
+                android:scaleY="10"
+                motion:framePosition="50"
+                motion:motionTarget="@id/btn_splash02"
+                motion:transitionEasing="decelerate" />
+
+            <KeyAttribute
+                android:alpha="1"
+                android:scaleX="1"
+                android:scaleY="1"
+                motion:framePosition="60"
+                motion:motionTarget="@id/btn_splash02"
+                motion:transitionEasing="accelerate" />
+
+            <KeyAttribute
+                android:alpha="1"
+                android:scaleX="1.15"
+                android:scaleY="1.15"
+                motion:framePosition="65"
+                motion:motionTarget="@id/btn_splash02"
+                motion:transitionEasing="accelerate" />
+
+            <KeyAttribute
+                android:alpha="1"
+                android:scaleX="1"
+                android:scaleY="1"
+                motion:framePosition="70"
+                motion:motionTarget="@id/btn_splash02"
+                motion:transitionEasing="accelerate" />
+
+            <KeyAttribute
+                android:alpha="1"
+                android:scaleX="1.08"
+                android:scaleY="1.08"
+                motion:framePosition="75"
+                motion:motionTarget="@id/btn_splash02"
+                motion:transitionEasing="accelerate" />
+
+            <KeyAttribute
+                android:alpha="1"
+                android:scaleX="1"
+                android:scaleY="1"
+                motion:framePosition="80"
+                motion:motionTarget="@id/btn_splash02"
+                motion:transitionEasing="accelerate" />
+
+            <KeyAttribute
+                android:alpha="0"
+                android:scaleX="10"
+                android:scaleY="10"
+                motion:framePosition="59"
+                motion:motionTarget="@id/btn_splash03"
+                motion:transitionEasing="decelerate" />
+
+            <KeyAttribute
+                android:alpha="0.2"
+                android:scaleX="10"
+                android:scaleY="10"
+                motion:framePosition="60"
+                motion:motionTarget="@id/btn_splash03"
+                motion:transitionEasing="decelerate" />
+
+            <KeyAttribute
+                android:alpha="1"
+                android:scaleX="1"
+                android:scaleY="1"
+                motion:framePosition="70"
+                motion:motionTarget="@id/btn_splash03"
+                motion:transitionEasing="accelerate" />
+
+            <KeyAttribute
+                android:alpha="1"
+                android:scaleX="1.15"
+                android:scaleY="1.15"
+                motion:framePosition="75"
+                motion:motionTarget="@id/btn_splash03"
+                motion:transitionEasing="accelerate" />
+
+            <KeyAttribute
+                android:alpha="1"
+                android:scaleX="1"
+                android:scaleY="1"
+                motion:framePosition="80"
+                motion:motionTarget="@id/btn_splash03"
+                motion:transitionEasing="accelerate" />
+
+            <KeyAttribute
+                android:alpha="1"
+                android:scaleX="1.08"
+                android:scaleY="1.08"
+                motion:framePosition="85"
+                motion:motionTarget="@id/btn_splash03"
+                motion:transitionEasing="accelerate" />
+
+            <KeyAttribute
+                android:alpha="1"
+                android:scaleX="1"
+                android:scaleY="1"
+                motion:framePosition="90"
+                motion:motionTarget="@id/btn_splash03"
+                motion:transitionEasing="accelerate" />
+        </KeyFrameSet>
+    </Transition>
+
+    <ConstraintSet android:id="@+id/start">
+
+        <Constraint
+            android:id="@+id/btn_left_to_right"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_marginStart="8dp"
+            android:layout_marginTop="32dp"
+            android:layout_marginEnd="8dp"
+            motion:layout_constraintEnd_toEndOf="parent"
+            motion:layout_constraintHorizontal_bias="0.5"
+            motion:layout_constraintStart_toStartOf="parent"
+            motion:layout_constraintTop_toTopOf="parent" />
+
+        <Constraint
+            android:id="@+id/btn_faded"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_marginStart="8dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="8dp"
+            motion:layout_constraintEnd_toEndOf="parent"
+            motion:layout_constraintStart_toStartOf="parent"
+            motion:layout_constraintTop_toBottomOf="@+id/btn_left_to_right" />
+
+        <Constraint
+            android:id="@+id/btn_scale_down"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_marginStart="8dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="8dp"
+            motion:layout_constraintEnd_toEndOf="parent"
+            motion:layout_constraintHorizontal_bias="0.5"
+            motion:layout_constraintStart_toStartOf="parent"
+            motion:layout_constraintTop_toBottomOf="@+id/btn_faded" />
+
+        <Constraint
+            android:id="@+id/btn_card_shuffle"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_marginStart="8dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="8dp"
+            motion:layout_constraintEnd_toEndOf="parent"
+            motion:layout_constraintHorizontal_bias="0.5"
+            motion:layout_constraintStart_toStartOf="parent"
+            motion:layout_constraintTop_toBottomOf="@+id/btn_scale_down" />
+
+        <Constraint
+            android:id="@+id/btn_splash01"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_marginStart="8dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="8dp"
+            motion:layout_constraintEnd_toEndOf="parent"
+            motion:layout_constraintHorizontal_bias="0.5"
+            motion:layout_constraintStart_toStartOf="parent"
+            motion:layout_constraintTop_toBottomOf="@+id/btn_card_shuffle" />
+
+        <Constraint
+            android:id="@+id/btn_splash02"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_marginStart="8dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="8dp"
+            motion:layout_constraintEnd_toEndOf="parent"
+            motion:layout_constraintHorizontal_bias="0.5"
+            motion:layout_constraintStart_toStartOf="parent"
+            motion:layout_constraintTop_toBottomOf="@+id/btn_splash01" />
+
+        <Constraint
+            android:id="@+id/btn_splash03"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_marginStart="8dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="8dp"
+            motion:layout_constraintEnd_toEndOf="parent"
+            motion:layout_constraintHorizontal_bias="0.5"
+            motion:layout_constraintStart_toStartOf="parent"
+            motion:layout_constraintTop_toBottomOf="@+id/btn_splash02" />
+
+
+    </ConstraintSet>
+
+    <ConstraintSet android:id="@+id/end">
+
+        <Constraint
+            android:id="@+id/btn_left_to_right"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_marginStart="8dp"
+            android:layout_marginTop="32dp"
+            android:layout_marginEnd="8dp"
+            motion:layout_constraintEnd_toEndOf="parent"
+            motion:layout_constraintHorizontal_bias="0.5"
+            motion:layout_constraintStart_toStartOf="parent"
+            motion:layout_constraintTop_toTopOf="parent" />
+
+        <Constraint
+            android:id="@+id/btn_faded"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_marginStart="8dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="8dp"
+            motion:layout_constraintEnd_toEndOf="parent"
+            motion:layout_constraintStart_toStartOf="parent"
+            motion:layout_constraintTop_toBottomOf="@+id/btn_left_to_right" />
+
+        <Constraint
+            android:id="@+id/btn_scale_down"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_marginStart="8dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="8dp"
+            motion:layout_constraintEnd_toEndOf="parent"
+            motion:layout_constraintHorizontal_bias="0.5"
+            motion:layout_constraintStart_toStartOf="parent"
+            motion:layout_constraintTop_toBottomOf="@+id/btn_faded" />
+
+        <Constraint
+            android:id="@+id/btn_card_shuffle"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_marginStart="8dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="8dp"
+            motion:layout_constraintEnd_toEndOf="parent"
+            motion:layout_constraintHorizontal_bias="0.5"
+            motion:layout_constraintStart_toStartOf="parent"
+            motion:layout_constraintTop_toBottomOf="@+id/btn_scale_down" />
+
+        <Constraint
+            android:id="@+id/btn_splash01"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_marginStart="8dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="8dp"
+            motion:layout_constraintEnd_toEndOf="parent"
+            motion:layout_constraintHorizontal_bias="0.5"
+            motion:layout_constraintStart_toStartOf="parent"
+            motion:layout_constraintTop_toBottomOf="@+id/btn_card_shuffle" />
+
+        <Constraint
+            android:id="@+id/btn_splash02"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_marginStart="8dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="8dp"
+            motion:layout_constraintEnd_toEndOf="parent"
+            motion:layout_constraintHorizontal_bias="0.5"
+            motion:layout_constraintStart_toStartOf="parent"
+            motion:layout_constraintTop_toBottomOf="@+id/btn_splash01" />
+
+        <Constraint
+            android:id="@+id/btn_splash03"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_marginStart="8dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="8dp"
+            motion:layout_constraintEnd_toEndOf="parent"
+            motion:layout_constraintHorizontal_bias="0.5"
+            motion:layout_constraintStart_toStartOf="parent"
+            motion:layout_constraintTop_toBottomOf="@+id/btn_splash02" />
+
+
+    </ConstraintSet>
+
+</MotionScene>
